@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>點名@Me（ReplyBox）隱私權政策</title>
+<style>
+  :root{--fg:#1b2430;--muted:#5d6b7a;--bg:#f6f8fa;--card:#fff;--border:#dde3ea;--brand:#0f9d8f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,"Noto Sans TC","Microsoft JhengHei",Roboto,sans-serif;line-height:1.8;font-size:15px}
+  .wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+  h1{font-size:25px;margin:0 0 4px}
+  .date{color:var(--muted);font-size:13px;margin:0 0 24px}
+  h2{font-size:17px;margin:30px 0 8px;padding-left:10px;border-left:3px solid var(--brand)}
+  p,li{margin:8px 0}
+  ul{padding-left:22px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 20px;margin:14px 0}
+  .hi{background:#e8f7f4;border:1px solid #b8e0da;border-radius:10px;padding:14px 18px;margin:16px 0}
+  .hi b{color:#0b7a6f}
+  code{background:#eef1f4;padding:1px 6px;border-radius:5px;font-size:13px}
+  .foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>點名@Me（ReplyBox）隱私權政策</h1>
+  <p class="date">生效日期：2026 年 12 月 20 日 · 版本：v3.88</p>
+
+  <div class="hi">
+    <b>一句話總結：</b>本 App 不連上網路、不註冊帳號、不收集或上傳任何個人資料。
+    所有通知內容、聯絡人名稱與設定只保存在你的手機裡，不會傳到任何伺服器。
+  </div>
+
+  <p>
+    點名@Me 是一款在本機運作的「通知轉待回清單」工具：它讀取手機通知欄的訊息，
+    整理成一張張「誰在等我」的待回卡片，讓你一鍵回到原本通訊軟體的對應對話框。
+    這份政策說明本 App 如何處理你的資料。
+  </p>
+
+  <h2>1. 我們收集什麼資料</h2>
+  <div class="card">
+    <p><b>基本上，我們不收集、不儲存、不傳送任何資料到外部。</b></p>
+    <p>App 的 AndroidManifest 中<b>沒有 <code>android.permission.INTERNET</code> 權限</b>，因此技術上就無法將任何資料傳上網路。具體來說：</p>
+    <ul>
+      <li><b>通知內容</b>：為了產生待回卡片，App 會在裝置內讀取通知的標題與內文。這些內容只寫入你手機上的應用程式私有儲存區（SharedPreferences），不會上傳。</li>
+      <li><b>聯絡人名稱</b>：你在「我在各平台的名字」自行輸入的名稱，只保存在本機，用於判斷群組訊息是否 @ 你。</li>
+      <li><b>設定與規則</b>：置頂名單、群組降噪規則、免打擾時段、介面語言等偏好，都只存在本機。</li>
+      <li><b>診斷紀錄</b>：App 會在裝置內保存最近若干筆操作紀錄，供你自行查看「規則為什麼生效」。不會自動送出。</li>
+    </ul>
+  </div>
+
+  <h2>2. 資料存在哪裡</h2>
+  <ul>
+    <li>所有卡片、名稱與設定：保存在 Android 應用程式的私有儲存區（<code>SharedPreferences</code>），其他 App 無法讀取。</li>
+    <li>診斷報告與換機備份：只有當你<b>主動</b>點「存成檔案」或「匯出備份」時，才會寫入你手機的下載資料夾（<code>Download</code>），並由你自行決定如何分享或保管。</li>
+    <li>本 App 沒有雲端備份、沒有伺服器、沒有資料庫。</li>
+  </ul>
+
+  <h2>3. 我們如何使用資料</h2>
+  <p>讀取通知的唯一目的，是即時把需要你回覆的訊息整理成卡片，並在你點按時帶你回到原通訊軟體的對應對話框。我們不會：</p>
+  <ul>
+    <li>分析、 Profiling 或記錄你的對話內容用於任何其他目的；</li>
+    <li>投放廣告，或與廣告主、數據中介分享資料；</li>
+    <li>將資料用於訓練人工智慧模型；</li>
+    <li>追蹤你在其他 App 或網站上的行為。</li>
+  </ul>
+
+  <h2>4. 我們與誰分享資料</h2>
+  <div class="hi">
+    <b>不與任何第三方分享。</b>本 App 沒有廣告 SDK、沒有分析 SDK、沒有崩潰回報服務，也沒有任何網路連線。
+  </div>
+  <p>
+    唯一涉及「分享」的情況，是你<b>自己主動</b>點選「傳到其他通訊軟體」或「存成檔案」時，
+    由 Android 系統的分享機制把診斷報告或設定備份交給你選擇的 App。這個動作完全由你觸發與控制。
+  </p>
+
+  <h2>5. 權限說明</h2>
+  <ul>
+    <li><b>通知使用權（Notification Listener）</b>：核心功能所需。用來讀取通知以產生待回卡片；需你親自到系統設定開啟。</li>
+    <li><b>發布通知（POST_NOTIFICATIONS）</b>：顯示待回提醒與常駐監聽狀態。</li>
+    <li><b>前景服務（FOREGROUND_SERVICE）</b>：維持監聽運作，並在通知欄顯示目前狀態。</li>
+    <li><b>使用情況存取（PACKAGE_USAGE_STATS）</b>：可選功能。用於判斷目標 App 是否已到前景，以便在返回時帶你回到點名@Me；你可不開啟，不影響主要提醒功能。</li>
+    <li><b>查詢所有應用程式（QUERY_ALL_PACKAGES）</b>：僅用於把 App 包名轉換成你看得懂的應用程式名稱。</li>
+    <li><b>開機啟動 / 忽略電池最佳化 / 喚醒鎖</b>：讓監聽服務在重開機或省電模式下仍能持續運作。</li>
+  </ul>
+
+  <h2>6. 資料保留與刪除</h2>
+  <ul>
+    <li>待回卡片最多保留 10 張，並可依你設定在 24 / 48 / 72 小時後自動移除。</li>
+    <li>已處理紀錄可依你設定保留 7 / 15 / 30 / 60 / 90 天（預設 90 天）後自動清除。</li>
+    <li>你想立即清除全部資料，只要<b>卸載本 App</b>即可；Android 會一併移除其私有儲存區內的所有資料。</li>
+  </ul>
+
+  <h2>7. 兒童隱私</h2>
+  <p>本 App 不針對未滿 13 歲的兒童，也不會刻意收集任何人的個人名額。若你是家長並發現子女使用本 App，可直接在裝置上卸載。</p>
+
+  <h2>8. 安全性</h2>
+  <p>
+    你的資料只存在本機，並受 Android 應用沙箱隔離保護。由於本 App 沒有網路權限，
+    資料不存在經由網路外洩的途徑。請妥善保管你的手機與螢幕鎖。
+  </p>
+
+  <h2>9. 政策變更</h2>
+  <p>若未來修改本政策，我們會更新本頁面的生效日期，並在 App 的「進版說明」中告知。</p>
+
+  <h2>10. 聯絡我們</h2>
+  <p>
+    若你對本隱私權政策有任何疑問，可透過以下方式聯絡開發者：
+  </p>
+  <p><b>電子郵件：</b>cl.yang0611@gmail.com</p>
+
+  <div class="foot">
+    本政策以 App 實際行為為準。點名@Me 的設計原則是「降低回訊息的心智負擔，而不是增加一個要照顧的 App」——
+    因此我們只做提醒與帶路，不碰你的對話內容，也不留住任何資料。
+  </div>
+
+</div>
+</body>
+</html>
